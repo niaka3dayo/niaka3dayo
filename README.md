@@ -38,6 +38,7 @@ TypeScriptを中心に、Webアプリケーションの設計・開発・運用�
 </a>
 
 - **[ほぼらじお 公式サイト](https://site.shijukairadio.com/)**（2026.11 · Webサイト）— VRChatの24時間ラジオ「ほぼらじお」の公式サイト。デザインと開発を担当しました。
+- **[マヌラボ 公式ウェブサイト](https://manulabo.2aka.io/)**（2026.11 · Webサイト）— 主催するVRChatのイベントコミュニティ「マヌラボ」の公式サイト。企画・設計・開発・運用を担当しています。
 
 <p align="center"><a href="https://niaka.booth.pm/items/9123231"><img src="./assets/tiles/ezraffle-latest.webp" alt="EzRaffle" width="50%"></a><a href="https://x.com/Riisya_Sweets/status/2116795253256757515"><img src="./assets/latest/komorebi-promo.svg" alt="初心者案内ワールド こもれび With Rinasciita プロモーション動画" width="50%"></a></p>
 
@@ -72,14 +73,12 @@ npx skills add niaka3dayo/agent-skills-vrc-udon
 
 自分で作ったワールドです。公開ワールドはワールドのページへ、イベント用の非公開ワールドは、そのイベントのVRChatグループへつながります。
 
-<a href="https://vrchat.com/home/launch?worldId=wrld_5c8bdc4f-4ada-4f66-9289-5497ec01c874"><img src="./assets/worlds/manuka-pumpkin-field.svg" alt="マヌカボチャ畑 / Manuka Pumpkin Field" width="100%"></a>
-
 <p align="center"><a href="https://vrchat.com/home/launch?worldId=wrld_83f0434e-b702-4e73-bfd2-913816ef5ed5"><img src="./assets/tiles/sugaria.webp" alt="しゅがりあ -Sugar Reactor-" width="50%"></a><a href="https://vrchat.com/home/launch?worldId=wrld_4a41c522-fc84-4cc0-aee4-ab2fddee73f1"><img src="./assets/tiles/amayadokari.webp" alt="あまやどかり" width="50%"></a><a href="https://vrchat.com/home/launch?worldId=wrld_12c89f0b-81c4-4d8f-9184-eb07143e961a"><img src="./assets/tiles/cyanaria.webp" alt="Cyanaria" width="50%"></a><a href="https://vrchat.com/home/group/grp_cf22616c-5903-4467-87e9-f1ebd5d592dd"><img src="./assets/tiles/manulabo.webp" alt="マヌラボ" width="50%"></a></p>
 
-- **[マヌカボチャ畑](https://vrchat.com/home/launch?worldId=wrld_5c8bdc4f-4ada-4f66-9289-5497ec01c874)** — 公開 · 2026.10 · 最大4人で遊ぶ協力ミニゲーム。日本語・英語・韓国語・中国語に対応。マヌカ集会イベント #マヌラボ の主催で制作
 - **[しゅがりあ -Sugar Reactor-](https://vrchat.com/home/launch?worldId=wrld_83f0434e-b702-4e73-bfd2-913816ef5ed5)** — 公開 · 2026.10 · いちごミルク色のラウンジ。PC / Android / iOS
 - **[あまやどかり](https://vrchat.com/home/launch?worldId=wrld_4a41c522-fc84-4cc0-aee4-ab2fddee73f1)** — 公開 · 雨宿りのためのワールド。公開2日で20,000 visits / 3,300 favorites
 - **[Cyanaria](https://vrchat.com/home/launch?worldId=wrld_12c89f0b-81c4-4d8f-9184-eb07143e961a)** — 公開 · 青い光と水の気配を楽しむワールド
+- **マヌカボチャ畑** — 公開終了 · 2026.10–11 · 最大4人で遊ぶ協力ミニゲーム。日本語・英語・韓国語・中国語に対応。マヌカ集会イベント #マヌラボ の主催で制作（最終記録：訪問 1,104 / お気に入り 70）
 - **[マヌラボ](https://vrchat.com/home/group/grp_cf22616c-5903-4467-87e9-f1ebd5d592dd)** — イベント用（非公開）· Webから動かせる連動ギミックも担当
 - **灯の館** — 過去に担当した、イベント用の非公開ワールドです。イベントの雰囲気に合わせて空間を設計しました。現在は担当していません。
 
@@ -113,6 +112,8 @@ npx skills add niaka3dayo/agent-skills-vrc-udon
 
 - **[ほぼらじお 公式サイト](https://site.shijukairadio.com/)**（2026.11）— 始終会が運営する、VRChatの24時間コミュニティラジオ「ほぼらじお」の公式サイトです。デザインと開発を担当しました。`Astro` `React` `Cloudflare Workers`
 - **[深海プロジェクト Aquelia](https://vrc-aquelia.com/)** — 公式サイトと登場人物管理システム「観測室」に加え、ワールド内のUdonギミック一式の開発と継続保守を担当しています。`Next.js` `React` `Cloudflare D1・R2` `UdonSharp`
+- **[マヌラボ 公式ウェブサイト](https://manulabo.2aka.io/)**（2026.11）— VRChatのイベントコミュニティ「マヌラボ」の公式サイトです。公開ページだけでなく、スタッフ向けの管理画面や通報フォームといった運営の仕組みも開発・運用しています。
+- **マヌラボ Discord サーバー管理ボット** — マヌラボのDiscordサーバー（公開・スタッフ用）の運営に使う自作ボットです。イベントの記録や巡回支援、スパム・レイド対策、モデレーション支援を行います。`TypeScript`
 - **MokaBoard** — 「スナック狐日和」専用のギミックです。Webシステムとワールド内の表示をつないでいます。
 - **[めたこぴ for VRC](https://metacopi.2aka.io/)** — VRChat写真のXMPメタデータを、ブラウザだけで閲覧・編集・コピーするツールです。画像はサーバーへ送りません。`Astro` `React` `TypeScript`
 - **Brown Wave** — 過去の個人開発。サウンドミキサー · 公開終了
