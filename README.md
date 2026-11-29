@@ -29,16 +29,12 @@ TypeScriptを中心に、Webアプリケーションの設計・開発・運用�
 
 ## Latest / 最近の仕事
 
-<a href="https://site.shijukairadio.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hoboradio-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hoboradio-light.svg">
-    <img src="./assets/hoboradio-light.svg" alt="ほぼらじお 公式サイトのトップページ。パソコンとスマートフォンの画面" width="100%">
-  </picture>
+<a href="https://manulabo.2aka.io/">
+  <img src="./assets/latest/manulabo-web.webp" alt="マヌラボ 公式ウェブサイトのトップページ" width="100%">
 </a>
 
-- **[ほぼらじお 公式サイト](https://site.shijukairadio.com/)**（2026.11 · Webサイト）— VRChatの24時間ラジオ「ほぼらじお」の公式サイト。デザインと開発を担当しました。
 - **[マヌラボ 公式ウェブサイト](https://manulabo.2aka.io/)**（2026.11 · Webサイト）— 主催するVRChatのイベントコミュニティ「マヌラボ」の公式サイト。企画・設計・開発・運用を担当しています。
+- **[ほぼらじお 公式サイト](https://site.shijukairadio.com/)**（2026.11 · Webサイト）— VRChatの24時間ラジオ「ほぼらじお」の公式サイト。デザインと開発を担当しました。
 
 <p align="center"><a href="https://niaka.booth.pm/items/9123231"><img src="./assets/tiles/ezraffle-latest.webp" alt="EzRaffle" width="50%"></a><a href="https://x.com/Riisya_Sweets/status/2116795253256757515"><img src="./assets/latest/komorebi-promo.svg" alt="初心者案内ワールド こもれび With Rinasciita プロモーション動画" width="50%"></a></p>
 
