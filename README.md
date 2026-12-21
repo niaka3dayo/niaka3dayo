@@ -38,6 +38,7 @@ TypeScriptを中心に、Webアプリケーションの設計・開発・運用�
 
 <p align="center"><a href="https://niaka.booth.pm/items/9123231"><img src="./assets/tiles/ezraffle-latest.webp" alt="EzRaffle" width="50%"></a><a href="https://x.com/Riisya_Sweets/status/2116795253256757515"><img src="./assets/latest/komorebi-promo.svg" alt="初心者案内ワールド こもれび With Rinasciita プロモーション動画" width="50%"></a></p>
 
+- **[枕までへこむふわふわダブルベッド](https://niaka.booth.pm/items/9458111)**（2026.12 · BOOTH · 500円）— 寝転ぶと枕まで体の形に合わせて沈む、VRChatワールド用のダブルベッド。[紹介動画](https://youtu.be/AQ2VIdz04Gs)
 - **[EzRaffle](https://niaka.booth.pm/items/9123231)**（2026.11 · BOOTH · 無料）— 参加ボタンで集めて、朱印スタンプで当選を発表するワールド用の抽選ギミック。[紹介動画](https://youtu.be/PW7CprpCrsA)
 - **[こもれび プロモーション動画](https://x.com/Riisya_Sweets/status/2116795253256757515)**（2026.11 · 制作協力）— リーシャさんのワールドの宣伝動画。構成・撮影・編集を担当しました。
 
@@ -84,7 +85,7 @@ npx skills add niaka3dayo/agent-skills-vrc-udon
 
 ワールド制作で面倒だったところを、小さな道具にして[BOOTH](https://niaka.booth.pm/)で配布しています。無料で使えるものもあります。
 
-<p align="center"><a href="https://niaka.booth.pm/items/8936165"><img src="./assets/tiles/sugar-reactor.webp" alt="Sugar Reactor" width="33.12%"></a><a href="https://niaka.booth.pm/items/8752801"><img src="./assets/tiles/eztalkdeck.webp" alt="Ezトークデッキ / EzTalkDeck" width="33.73%"></a><a href="https://niaka.booth.pm/items/9123231"><img src="./assets/tiles/ezraffle.webp" alt="EzRaffle" width="33.12%"></a><a href="https://booth.pm/ja/items/8568688"><img src="./assets/tiles/ezmirror.webp" alt="EzMirror" width="33.12%"></a><a href="https://booth.pm/ja/items/8320267"><img src="./assets/tiles/oborozuki.webp" alt="朧月 - Oborozuki Shader" width="33.73%"></a><a href="https://booth.pm/ja/items/7719130"><img src="./assets/tiles/font-tool.webp" alt="フォントを一括置き換えするやつ" width="33.12%"></a></p>
+<p align="center"><a href="https://niaka.booth.pm/items/8936165"><img src="./assets/tiles/sugar-reactor.webp" alt="Sugar Reactor" width="33.12%"></a><a href="https://niaka.booth.pm/items/8752801"><img src="./assets/tiles/eztalkdeck.webp" alt="Ezトークデッキ / EzTalkDeck" width="33.73%"></a><a href="https://niaka.booth.pm/items/9123231"><img src="./assets/tiles/ezraffle.webp" alt="EzRaffle" width="33.12%"></a><a href="https://booth.pm/ja/items/8568688"><img src="./assets/tiles/ezmirror.webp" alt="EzMirror" width="33.12%"></a><a href="https://booth.pm/ja/items/8320267"><img src="./assets/tiles/oborozuki.webp" alt="朧月 - Oborozuki Shader" width="33.73%"></a><a href="https://booth.pm/ja/items/7719130"><img src="./assets/tiles/font-tool.webp" alt="フォントを一括置き換えするやつ" width="33.12%"></a><a href="https://niaka.booth.pm/items/9458111"><img src="./assets/tiles/fuwafuwa-bed.webp" alt="枕までへこむふわふわダブルベッド" width="33.73%"></a></p>
 
 <a href="https://vpm.2aka.io/"><img src="./assets/products/vpm.svg" alt="NiAkaDev VPM Repository" width="100%"></a>
 
@@ -94,6 +95,7 @@ npx skills add niaka3dayo/agent-skills-vrc-udon
 - **[EzMirror](https://booth.pm/ja/items/8568688)** — ワールド用ミラー · 無料
 - **[朧月](https://booth.pm/ja/items/8320267)** — 月のシェーダー · 無料
 - **[フォントを一括置き換えするやつ](https://booth.pm/ja/items/7719130)** — Unityエディタ拡張
+- **[枕までへこむふわふわダブルベッド](https://niaka.booth.pm/items/9458111)** — ベッドギミック · ¥500
 - **[NiAkaDev VPM Repository](https://vpm.2aka.io/)** — VCC / ALCOMから導入 · [`index.json`](https://vpm.2aka.io/index.json)
 
 *Small tools made while building VRChat worlds.*

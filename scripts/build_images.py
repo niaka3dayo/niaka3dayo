@@ -691,6 +691,7 @@ ROWS = [
     [("worlds/cyanaria.webp", "cyanaria"), ("worlds/manulabo.webp", "manulabo")],
     [("products/sugar-reactor.webp", "sugar-reactor"), ("products/eztalkdeck.webp", "eztalkdeck"), ("products/ezraffle.webp", "ezraffle")],
     [("products/ezmirror.webp", "ezmirror"), ("products/oborozuki.webp", "oborozuki"), ("products/font-tool.webp", "font-tool")],
+    [None, ("products/fuwafuwa-bed.webp", "fuwafuwa-bed"), None],
     [("projects/hoboradio.webp", "hoboradio"), ("projects/aquelia.webp", "aquelia")],
     [("projects/mokaboard.webp", "mokaboard"), ("projects/metacopi.webp", "metacopi")],
 ]
@@ -721,6 +722,8 @@ def tiles(f: dict[str, Font]) -> None:
     for row in ROWS:
         ratio = None
         for index, item in enumerate(row):
+            if item is None:
+                continue
             if item == KOMOREBI:
                 write(ASSETS / "latest" / "komorebi-promo.svg", komorebi_card(f, gutters(len(row), index, 960)))
                 ratio = ratio or 960 / 540
