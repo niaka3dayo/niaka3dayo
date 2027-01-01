@@ -691,7 +691,7 @@ ROWS = [
     [("worlds/cyanaria.webp", "cyanaria"), ("worlds/manulabo.webp", "manulabo")],
     [("products/sugar-reactor.webp", "sugar-reactor"), ("products/eztalkdeck.webp", "eztalkdeck"), ("products/ezraffle.webp", "ezraffle")],
     [("products/ezmirror.webp", "ezmirror"), ("products/oborozuki.webp", "oborozuki"), ("products/font-tool.webp", "font-tool")],
-    [None, ("products/fuwafuwa-bed.webp", "fuwafuwa-bed"), None],
+    [("products/nia-kite.webp", "nia-kite"), ("products/fuwafuwa-bed.webp", "fuwafuwa-bed"), None],
     [("projects/hoboradio.webp", "hoboradio"), ("projects/aquelia.webp", "aquelia")],
     [("projects/mokaboard.webp", "mokaboard"), ("projects/metacopi.webp", "metacopi")],
 ]
