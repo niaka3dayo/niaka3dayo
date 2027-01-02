@@ -144,7 +144,7 @@ npx skills add niaka3dayo/agent-skills-vrc-udon
 
 <p align="center"><a href="https://vrchat.com/home/launch?worldId=wrld_9b2c50dc-ed45-4642-8ae5-6ace55a108e5"><img src="./assets/tiles/penpen-wars.webp" alt="ペンペンウォーズ" width="50%"></a></p>
 
-- **[ペンペンウォーズ](https://vrchat.com/home/launch?worldId=wrld_9b2c50dc-ed45-4642-8ae5-6ace55a108e5)**（2027.01 · Produced by 鬼くらげ / Created by NiAka）— 鬼くらげさんと共同開発した、VRChat向けのペンギン防衛ゲームです。開発を担当し、ペンギン49種とアップグレード73種を実装しました。開発はGitHubのIssue駆動で進め、IssueとPull Requestは合計924件です（2027年1月2日時点）。Unity / UdonSharp製で、PC専用です。[紹介動画](https://x.com/kgrfenrir/status/2139314896781402368)
+- **[ペンペンウォーズ](https://vrchat.com/home/launch?worldId=wrld_9b2c50dc-ed45-4642-8ae5-6ace55a108e5)**（2027.01 · Produced by 鬼くらげ / Created by NiAka）— 鬼くらげさんと共同開発した、VRChat向けのペンギン防衛ゲームです。開発を担当し、多彩なペンギンとアップグレードを実装しました。開発はGitHubのIssue駆動で進めました。Unity / UdonSharp製で、PC専用です。[紹介動画](https://x.com/kgrfenrir/status/2139314896781402368)
 - **[こもれび With Rinasciita プロモーション動画](https://x.com/Riisya_Sweets/status/2116795253256757515)**（2026.11）— リーシャさんのワールド「初心者案内ワールド こもれび With Rinasciita」の宣伝動画です。構成・撮影・編集を担当し、リーシャさんのXで公開されました。
 - **[HoboRadio / ほぼらじお（ラジオギミック）](https://booth.pm/ja/items/8041466)** — 始終会が開発・運営するVRChat向けラジオギミックです。開発アドバイザーとして、コードレビューと設計・実装の助言を担当しています。公式頒布ページでは「外部協力・技術サポート」としてクレジットされています。[GitHub](https://github.com/Shijukai/HoboRadio)
 
