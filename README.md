@@ -38,6 +38,7 @@ TypeScriptを中心に、Webアプリケーションの設計・開発・運用�
 
 <p align="center"><a href="https://niaka.booth.pm/items/9123231"><img src="./assets/tiles/ezraffle-latest.webp" alt="EzRaffle" width="50%"></a><a href="https://x.com/Riisya_Sweets/status/2116795253256757515"><img src="./assets/latest/komorebi-promo.svg" alt="初心者案内ワールド こもれび With Rinasciita プロモーション動画" width="50%"></a></p>
 
+- **[ペンペンウォーズ](https://vrchat.com/home/launch?worldId=wrld_9b2c50dc-ed45-4642-8ae5-6ace55a108e5)**（2027.01 · VRChatゲーム · PC専用）— ペンギンの郵便隊で全100階の遠征に挑む、一人用の防衛ローグライト。鬼くらげさんと共同開発し、開発を担当しました。鬼くらげさんのワールド「ペンちる」で遊べます。[紹介動画](https://x.com/kgrfenrir/status/2139314896781402368)
 - **[にあ凧](https://niaka.booth.pm/items/9594867)**（2027.01 · BOOTH · 無料）— 糸巻きを持って空へ揚げる、VRChatワールド用の凧揚げギミック。自分の絵を凧に貼れます。[紹介動画](https://youtu.be/vUX7C1bJA9E)
 - **[枕までへこむふわふわダブルベッド](https://niaka.booth.pm/items/9458111)**（2026.12 · BOOTH · 500円）— 寝転ぶと枕まで体の形に合わせて沈む、VRChatワールド用のダブルベッド。[紹介動画](https://youtu.be/AQ2VIdz04Gs)
 - **[EzRaffle](https://niaka.booth.pm/items/9123231)**（2026.11 · BOOTH · 無料）— 参加ボタンで集めて、朱印スタンプで当選を発表するワールド用の抽選ギミック。[紹介動画](https://youtu.be/PW7CprpCrsA)
@@ -139,12 +140,15 @@ npx skills add niaka3dayo/agent-skills-vrc-udon
 
 ## Collaborations / 制作協力・技術協力
 
-ほかの人の作品に、動画やコードで関わった仕事です。作品の作者は、それぞれの制作者やチームです。
+ほかの人の作品に動画やコードで関わった仕事と、ほかの人と共同で開発した作品です。共同開発を除き、作品の作者はそれぞれの制作者やチームです。
 
+<p align="center"><a href="https://vrchat.com/home/launch?worldId=wrld_9b2c50dc-ed45-4642-8ae5-6ace55a108e5"><img src="./assets/tiles/penpen-wars.webp" alt="ペンペンウォーズ" width="50%"></a></p>
+
+- **[ペンペンウォーズ](https://vrchat.com/home/launch?worldId=wrld_9b2c50dc-ed45-4642-8ae5-6ace55a108e5)**（2027.01 · Produced by 鬼くらげ / Created by NiAka）— 鬼くらげさんと共同開発した、VRChat向けのペンギン防衛ゲームです。開発を担当し、ペンギン49種とアップグレード73種を実装しました。開発はGitHubのIssue駆動で進め、IssueとPull Requestは合計924件です（2027年1月2日時点）。Unity / UdonSharp製で、PC専用です。[紹介動画](https://x.com/kgrfenrir/status/2139314896781402368)
 - **[こもれび With Rinasciita プロモーション動画](https://x.com/Riisya_Sweets/status/2116795253256757515)**（2026.11）— リーシャさんのワールド「初心者案内ワールド こもれび With Rinasciita」の宣伝動画です。構成・撮影・編集を担当し、リーシャさんのXで公開されました。
 - **[HoboRadio / ほぼらじお（ラジオギミック）](https://booth.pm/ja/items/8041466)** — 始終会が開発・運営するVRChat向けラジオギミックです。開発アドバイザーとして、コードレビューと設計・実装の助言を担当しています。公式頒布ページでは「外部協力・技術サポート」としてクレジットされています。[GitHub](https://github.com/Shijukai/HoboRadio)
 
-*Promotion video production and technical advisory work for other creators' projects.*
+*Game co-development with 鬼くらげ, plus promotion video production and technical advisory work for other creators' projects.*
 
 ## About
 
